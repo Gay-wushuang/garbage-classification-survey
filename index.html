@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="西安市鄠邑区居民垃圾分类实施效果匿名调查问卷">
+  <title>鄠邑区垃圾分类实施效果调查问卷</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">匿名问卷 · 约 3 分钟</p>
+        <h1>西安市鄠邑区垃圾分类实施效果调查</h1>
+        <p class="hero__lead">
+          本问卷用于课程实践调研，仅收集统计分析所需信息，不收集姓名、电话、身份证号等个人敏感信息。
+        </p>
+        <div class="hero__meta" aria-label="问卷说明">
+          <span>完全匿名</span>
+          <span>移动端友好</span>
+          <span>数据可导出统计</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="survey-layout">
+      <aside class="progress-panel" aria-label="填写进度">
+        <div class="progress-panel__top">
+          <span class="progress-panel__label">完成进度</span>
+          <strong id="progress-text">0/12</strong>
+        </div>
+        <div class="progress-bar" aria-hidden="true">
+          <span id="progress-fill"></span>
+        </div>
+        <p id="collector-status" class="collector-status"></p>
+      </aside>
+
+      <section class="survey-card" aria-labelledby="survey-title">
+        <div class="survey-card__head">
+          <h2 id="survey-title">请根据实际情况填写</h2>
+          <p>带 * 的题目为必填项，提交后会写入配置的数据收集端。</p>
+        </div>
+
+        <form id="survey-form" class="survey-form" novalidate>
+          <input type="hidden" name="survey_title" value="西安市鄠邑区垃圾分类实施效果调查">
+          <input type="hidden" name="submitted_at" id="submitted-at">
+          <div id="question-sections"></div>
+
+          <div class="form-actions">
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+            <button id="submit-btn" class="submit-btn" type="submit">
+              <span class="submit-btn__idle">提交问卷</span>
+              <span class="submit-btn__busy">提交中...</span>
+            </button>
+          </div>
+        </form>
+
+        <div id="success-panel" class="success-panel" hidden>
+          <h2>提交成功，感谢参与！</h2>
+          <p>你的反馈已记录。后续可在 Google 表格或表单服务后台导出 CSV/Excel 进行统计。</p>
+          <button class="secondary-btn" type="button" id="restart-btn">填写另一份</button>
+        </div>
+
+        <noscript>
+          <p class="noscript">当前问卷需要启用 JavaScript 才能完成校验和提交。</p>
+        </noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>西安石油大学《习近平新时代中国特色社会主义思想概论》实践小组 · 2026 年 5 月</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
